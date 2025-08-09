@@ -1,0 +1,14 @@
+{
+  "report_data": [
+    {
+      "game": "NY win4",
+      "hits": 12,
+      "hit_rate": 0.34
+    },
+    {
+      "game": "NY play3",
+      "hits": 9,
+      "hit_rate": 0.42
+    }
+  ]
+}
